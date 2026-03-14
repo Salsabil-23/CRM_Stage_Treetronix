@@ -1,0 +1,160 @@
+.products-container {
+  padding: 1rem;
+}
+
+.products-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.empty-text {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+  gap: 1rem;
+}
+
+.product-card {
+  background-color: #f4f6f8;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+  text-align: center;
+  position: relative;
+}
+
+.product-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #6c757d;
+  color: white;
+  font-size: 28px;
+  line-height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  user-select: none;
+}
+
+.product-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 0.5rem 0;
+  font-weight: 600;
+}
+
+.product-card p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.delete-btn {
+  margin-top: 0.7rem;
+  background-color: #dc3545;
+  border: none;
+  color: white;
+  padding: 0.35rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+.edit-btn {
+  background-color: #e7923c;
+  margin-top: 0.7rem;
+  border: none;
+  color: white;
+  padding: 0.35rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn:hover {
+  background-color: #e7923c;
+}
+.feedback-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.feedback-btn:hover {
+  background-color: #2980b9;
+}
+.comment-section {
+  margin-top: 10px;
+}
+.comment-form {
+  display: flex;
+  gap: 8px;
+}
+.comment-form input {
+  flex: 1;
+  padding: 6px;
+}
+.comment-list {
+  margin-top: 8px;
+}
+.comment-card {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.comment-avatar {
+  background-color: #345;
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.comment-body p {
+  margin: 0;
+}
+
+.add-product-form form{
+  background-color: #f8f9fa;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: auto;
+}
+
+.add-product-form h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.add-product-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

@@ -1,0 +1,73 @@
+.lead-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.lead-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.lead-filter {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lead-filter select {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+.lead-message {
+  font-weight: bold;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.lead-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colonnes égales */
+  gap: 20px; /* espace entre les cartes */
+  margin-top: 20px;
+}
+
+.lead-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.lead-card.edit input{
+  display: block;
+  width: 60%;
+  margin: 10px 20px;
+  padding: 8px;
+}
+
+.lead-actions {
+  margin-top: 10px;
+  margin-left: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.lead-actions button {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+.lead-actions button.edit {
+  background-color: #3498db;
+}
+
+.lead-actions button.delete {
+  background-color: #e74c3c;
+}
